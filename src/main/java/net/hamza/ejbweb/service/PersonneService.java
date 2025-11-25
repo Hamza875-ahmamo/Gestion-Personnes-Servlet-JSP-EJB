@@ -18,6 +18,7 @@ import java.util.UUID;
 
     @PostConstruct
     public void init() {
+        em.createNativeQuery("SELECT 1").getSingleResult();
 
         if (getAllPersonnes().isEmpty()) {
             createPersonne(new Personne(25, "Doe", "John"));

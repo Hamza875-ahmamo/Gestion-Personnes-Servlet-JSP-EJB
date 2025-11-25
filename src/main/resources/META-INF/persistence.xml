@@ -7,7 +7,7 @@
         <jta-data-source>java:jboss/datasources/ExampleDS</jta-data-source> <!-- Datasource par défaut de WildFly (H2) -->
         <class>net.hamza.ejbweb.model.Personne</class>
         <properties>
-            <property name="hibernate.hbm2ddl.auto" value="create-drop"/> <!-- Crée et drop le schéma pour tests -->
+            <property name="hibernate.hbm2ddl.auto" value="update"/> <!-- Crée et drop le schéma pour tests -->
             <property name="hibernate.dialect" value="org.hibernate.dialect.H2Dialect"/>
             <property name="hibernate.show_sql" value="true"/> <!-- Pour debug -->
         </properties>
